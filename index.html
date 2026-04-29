@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ekseerat | The Sacred Herbal Clinic</title>
+    <meta name="description" content="Experience the pinnacle of natural healing at Ekseerat Herbal Clinic. Ancient wisdom meets modern luxury.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- GSAP for Level 1000 Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+    <div class="custom-cursor"></div>
+    <div class="noise"></div>
+    <div class="particles-container"></div>
+    <div class="cinematic-overlay"></div>
+    
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-container">
+            <a href="index.html" class="logo" onclick="window.location.reload();">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 100 100" class="main-icon">
+                        <path d="M50 20 C20 20 10 50 10 80 C10 80 40 90 50 70 C60 90 90 80 90 80 C90 50 80 20 50 20 Z" fill="var(--primary)"/>
+                        <circle cx="50" cy="55" r="12" fill="var(--gold)"/>
+                        <path d="M50 43 L50 67" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <div class="logo-text-wrapper">
+                    <span class="logo-text">EKSEERAT</span>
+                    <span class="logo-subtext">HERBAL CLINIC</span>
+                </div>
+            </a>
+            
+            <div class="nav-links">
+                <a href="#doctor" class="nav-item">Find Doctors</a>
+                <a href="#treatments" class="nav-item">Clinical Courses</a>
+                <a href="treatments.html" class="nav-item">Medicines</a>
+                <a href="#philosophy" class="nav-item">Health Hub</a>
+                <a href="#forum" class="nav-item">Forum</a>
+            </div>
+
+            <div class="nav-actions">
+                <a href="https://wa.me/923102824190?text=I%20would%20like%20to%20book%20an%20appointment." class="btn btn-primary shimmer">Book Appointment</a>
+            </div>
+
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg">
+            <div class="gradient-sphere"></div>
+        </div>
+        <div class="container hero-grid">
+            <div class="hero-text">
+                <h2 class="pre-title">Est. 1998</h2>
+                <h1 class="hero-title">Ancient Wisdom. <br> <span class="italic">Clinical Excellence.</span></h1>
+                <p class="hero-p">Ekseerat is a sanctuary where the essence of nature is distilled into premium wellness protocols by our expert medical panel. Discover the future of herbalism.</p>
+                <div class="hero-btns">
+                    <a href="#treatments" class="btn btn-primary">Clinical Courses</a>
+                    <a href="#specialists" class="btn btn-outline">Our Expert Team</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="agent-wrapper">
+                    <div class="digital-agent">
+                        <div class="sphere">
+                            <div class="leaf"></div>
+                            <div class="glare"></div>
+                        </div>
+                        <div class="orbit">
+                            <div class="elixir elixir-1"></div>
+                            <div class="elixir elixir-2"></div>
+                            <div class="elixir elixir-3"></div>
+                        </div>
+                    </div>
+                    <div class="agent-shadow"></div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span class="line"></span>
+            <span class="text">Scroll to Explore</span>
+        </div>
+    </section>
+
+    <!-- Philosophy Section -->
+    <section id="philosophy" class="philosophy">
+        <div class="philosophy-bg-text">PHILOSOPHY</div>
+        <div class="container section-grid">
+            <div class="section-image">
+                <div class="sacred-visual">
+                    <div class="visual-border"></div>
+                    <svg viewBox="0 0 100 100" class="sacred-leaf-icon">
+                        <path d="M50 10 C30 10 10 30 10 50 C10 70 30 90 50 90 C70 90 90 70 90 50 C90 30 70 10 50 10 Z" fill="none" stroke="var(--primary)" stroke-width="0.5"/>
+                        <path d="M50 20 L50 80 M20 50 L80 50" stroke="var(--gold)" stroke-width="0.5" opacity="0.3"/>
+                        <path d="M50 20 C20 20 10 50 10 80 C10 80 40 90 50 70 C60 90 90 80 90 80 C90 50 80 20 50 20 Z" fill="var(--primary)" fill-opacity="0.1"/>
+                        <circle cx="50" cy="55" r="5" fill="var(--gold)"/>
+                    </svg>
+                    <div class="visual-decoration"></div>
+                </div>
+            </div>
+            <div class="section-content">
+                <h3 class="section-subtitle">Our Philosophy</h3>
+                <h2 class="section-title">The Art of <span class="accent">Distillation</span></h2>
+                <p class="section-p">At Ekseerat, we believe that true health is found in the balance between the elements. Our master herbalists spend decades mastering the "Iksir" (Elixir) — the concentrated life force of sacred plants.</p>
+                <ul class="benefit-list">
+                    <li><span>01</span> 100% Wild-Harvested Botanicals</li>
+                    <li><span>02</span> Alchemical Extraction Methods</li>
+                    <li><span>03</span> Personalized Healing Protocols</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Medical Dashboard Search Hero -->
+    <section class="medical-dashboard">
+        <div class="container">
+            <div class="search-hero">
+                <h3 class="section-subtitle" style="color: var(--primary-mint);">Find Your Solution</h3>
+                <h2 class="section-title">Search Herbal Treatments</h2>
+                <p style="opacity: 0.8;">Instantly find the right clinical course for your health needs.</p>
+                
+                <form class="search-container shimmer" id="searchForm">
+                    <input type="text" class="search-input" placeholder="Search e.g. Male Vitality, Weight Gain, Hair Fall..." required>
+                    <button type="submit" class="search-btn">Find Treatment</button>
+                </form>
+            </div>
+
+            <!-- Specialists Section -->
+            <div id="specialists" class="specialists-grid">
+                <!-- Specialist 1: Dr. Ajmal -->
+                <div class="doctor-profile">
+                    <div class="doctor-image">
+                        <div style="width: 100%; height: 100%; display: flex; justify-content: center; align-items: center; font-size: 8rem; background: linear-gradient(135deg, var(--primary-mint), var(--white));">👨‍⚕️</div>
+                        <div class="doctor-badge">Dr. Ajmal</div>
+                    </div>
+                    <div class="doctor-info">
+                        <h3 class="section-subtitle">Lead Consultant</h3>
+                        <h2 class="section-title">Dr. <span class="italic">Ajmal</span></h2>
+                        <p class="section-p">Principal specialist with over 25 years of experience in alchemical herbalism and metabolic disorders.</p>
+                        <a href="https://wa.me/923102824190?text=I%20want%20to%20consult%20with%20Dr.%20Ajmal." class="btn btn-primary">Book Dr. Ajmal</a>
+                    </div>
+                </div>
+
+                <!-- Specialist 2: Placeholder -->
+                <div class="doctor-profile">
+                    <div class="doctor-image">
+                        <div style="width: 100%; height: 100%; display: flex; justify-content: center; align-items: center; font-size: 8rem; background: linear-gradient(135deg, #e0f2fe, var(--white));">👩‍⚕️</div>
+                        <div class="doctor-badge">Medical Specialist</div>
+                    </div>
+                    <div class="doctor-info">
+                        <h3 class="section-subtitle">Associate Consultant</h3>
+                        <h2 class="section-title">Clinical <span class="italic">Team</span></h2>
+                        <p class="section-p">Our board-certified associates specialize in holistic reproductive health and nutritional rehabilitation.</p>
+                        <a href="https://wa.me/923102824190?text=I%20want%20to%20consult%20with%20the%20medical%20team." class="btn btn-secondary">Contact Clinic Desk</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Treatments Section (Dashboard) -->
+    <section id="treatments" class="treatments dashboard">
+        <div class="container">
+            <div class="center-text">
+                <h3 class="section-subtitle">Our Specializations</h3>
+                <h2 class="section-title">Dr. Ajmal's Expert Courses</h2>
+                <p class="section-p" style="margin: 0 auto 3rem; max-width: 700px;">Experience specialized herbal protocols designed by Dr. Ajmal to target specific health challenges and restore your natural vitality.</p>
+            </div>
+            <div class="treatment-grid">
+                <!-- 1. Fat Loss -->
+                <div class="card card-hover shimmer">
+                    <div class="card-graphical">🏃‍♂️</div>
+                    <h4>Fat Loss Course</h4>
+                    <p>Natural metabolic boosting and lipid regulation using organic thermogenic extracts.</p>
+                    <a href="https://wa.me/923102824190?text=I%20am%20interested%20in%20the%20Fat%20Loss%20Course." target="_blank" rel="noopener" class="btn-wa">Contact Doctor</a>
+                </div>
+
+                <!-- 2. Fertility -->
+                <div class="card card-hover shimmer">
+                    <div class="card-graphical">👶</div>
+                    <h4>Fertility Course</h4>
+                    <p>Comprehensive reproductive support and hormonal balancing for aspiring parents.</p>
+                    <a href="https://wa.me/923102824190?text=I%20am%20interested%20in%20the%20Fertility%20Course." target="_blank" rel="noopener" class="btn-wa">Contact Doctor</a>
+                </div>
+
+                <!-- 3. Pain -->
+                <div class="card card-hover shimmer">
+                    <div class="card-graphical">🩹</div>
+                    <h4>Pain Course</h4>
+                    <p>Advanced herbal analgesics and anti-inflammatory protocols for chronic pain management.</p>
+                    <a href="https://wa.me/923102824190?text=I%20am%20interested%20in%20the%20Pain%20Course." target="_blank" rel="noopener" class="btn-wa">Contact Doctor</a>
+                </div>
+
+                <!-- 4. Gender Selection -->
+                <div class="card card-hover shimmer">
+                    <div class="card-graphical">🧬</div>
+                    <h4>Gender Selection</h4>
+                    <p>Ancient wisdom meets dietary protocols for natural family planning and balance.</p>
+                    <a href="https://wa.me/923102824190?text=I%20am%20interested%20in%20Gender%20Selection." target="_blank" rel="noopener" class="btn-wa">Contact Doctor</a>
+                </div>
+
+                <!-- 5. Baldness -->
+                <div class="card card-hover shimmer">
+                    <div class="card-graphical">💇‍♂️</div>
+                    <h4>Hair Treatment</h4>
+                    <p>Follicle stimulation and scalp nourishment to combat baldness and promote regrowth.</p>
+                    <a href="https://wa.me/923102824190?text=I%20am%20interested%20in%20the%20Baldness%20Hair%20Treatment." target="_blank" rel="noopener" class="btn-wa">Contact Doctor</a>
+                </div>
+
+                <!-- 6. Blood Treatment -->
+                <div class="card card-hover shimmer">
+                    <div class="card-graphical">🩸</div>
+                    <h4>Blood Treatment</h4>
+                    <p>Herbal purification and detoxification to enhance oxygen delivery and immune response.</p>
+                    <a href="https://wa.me/923102824190?text=I%20am%20interested%20in%20Blood%20Treatment." target="_blank" rel="noopener" class="btn-wa">Contact Doctor</a>
+                </div>
+
+                <!-- 7. Skin Color -->
+                <div class="card card-hover shimmer">
+                    <div class="card-graphical">✨</div>
+                    <h4>Skin Color</h4>
+                    <p>Melanin regulation and deep tissue glow through internal herbal elixirs.</p>
+                    <a href="https://wa.me/923102824190?text=I%20am%20interested%20in%20Skin%20Color%20treatment." target="_blank" rel="noopener" class="btn-wa">Contact Doctor</a>
+                </div>
+
+                <!-- 8. Height -->
+                <div class="card card-hover shimmer">
+                    <div class="card-graphical">📏</div>
+                    <h4>Height Treatment</h4>
+                    <p>Growth hormone support and skeletal mineralization for developmental optimization.</p>
+                    <a href="https://wa.me/923102824190?text=I%20am%20interested%20in%20Height%20Treatment." target="_blank" rel="noopener" class="btn-wa">Contact Doctor</a>
+                </div>
+
+                <!-- 9. Hirsutism -->
+                <div class="card card-hover shimmer">
+                    <div class="card-graphical">🌫️</div>
+                    <h4>Hirsutism</h4>
+                    <p>Addressing hormonal imbalances to manage unwanted hair growth effectively.</p>
+                    <a href="https://wa.me/923102824190?text=I%20am%20interested%20in%20Hirsutism%20treatment." target="_blank" rel="noopener" class="btn-wa">Contact Doctor</a>
+                </div>
+
+                <!-- 10. Nutritional Rehab -->
+                <div class="card card-hover shimmer">
+                    <div class="card-graphical">🍏</div>
+                    <h4>Nutritional Rehab</h4>
+                    <p>Restoring metabolic health through personalized nutrient density protocols.</p>
+                    <a href="https://wa.me/923102824190?text=I%20am%20interested%20in%20Nutritional%20Rehabilitation." target="_blank" rel="noopener" class="btn-wa">Contact Doctor</a>
+                </div>
+
+                <!-- 11. Reproductive Health -->
+                <div class="card card-hover shimmer">
+                    <div class="card-graphical">🩺</div>
+                    <h4>Reproductive Health</h4>
+                    <p>Holistic maintenance and support for long-term reproductive wellness.</p>
+                    <a href="https://wa.me/923102824190?text=I%20am%20interested%20in%20Reproductive%20Health." target="_blank" rel="noopener" class="btn-wa">Contact Doctor</a>
+                </div>
+
+                <!-- 12. Anemia Treatment -->
+                <div class="card card-hover shimmer">
+                    <div class="card-graphical">💉</div>
+                    <h4>Anemia Treatment</h4>
+                    <p>Iron-rich herbal concentrates and blood-building support for vitality.</p>
+                    <a href="https://wa.me/923102824190?text=I%20am%20interested%20in%20Anemia%20Treatment." target="_blank" rel="noopener" class="btn-wa">Contact Doctor</a>
+                </div>
+
+                <!-- 13. General Debility -->
+                <div class="card card-hover shimmer">
+                    <div class="card-graphical">⚡</div>
+                    <h4>Fatigue & Debility</h4>
+                    <p>Adrenal support and energy restoration for chronic fatigue and weakness.</p>
+                    <a href="https://wa.me/923102824190?text=I%20am%20interested%20in%20General%20Debility%20and%20Fatigue%20treatment." target="_blank" rel="noopener" class="btn-wa">Contact Doctor</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Forum Section -->
+    <section id="forum" class="forum-section">
+        <div class="container">
+            <div class="glass-panel forum-container">
+                <h3 class="section-subtitle">Clinical Forum</h3>
+                <h2 class="section-title">Submit Your <span class="italic">Inquiry</span></h2>
+                <p class="section-p">Detailed consultations require precise information. Please fill out the form below for a clinical review.</p>
+
+                <form class="forum-form" id="consultationForm">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label>Full Name</label>
+                            <input type="text" id="name" placeholder="Enter your full name" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Contact Number</label>
+                            <div class="number-input-group">
+                                <select id="countryCode">
+                                    <option value="+92">PK (+92)</option>
+                                    <option value="+1">US (+1)</option>
+                                    <option value="+44">UK (+44)</option>
+                                    <option value="+971">UAE (+971)</option>
+                                    <option value="+966">KSA (+966)</option>
+                                </select>
+                                <input type="text" id="phone" placeholder="Phone Number" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Select Country</label>
+                            <select id="countrySelect" required>
+                                <option value="">Select Country</option>
+                                <option value="Pakistan">Pakistan</option>
+                                <option value="USA">USA</option>
+                                <option value="UK">UK</option>
+                                <option value="UAE">UAE</option>
+                                <option value="Saudi Arabia">Saudi Arabia</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>City</label>
+                            <input type="text" id="city" placeholder="Enter your city" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Interested Treatment</label>
+                            <select id="treatmentSelect" required>
+                                <option value="">Select Treatment</option>
+                                <option value="Fat Loss">Fat Loss Course</option>
+                                <option value="Fertility">Fertility Course</option>
+                                <option value="Pain">Pain Course</option>
+                                <option value="Gender Selection">Gender Selection</option>
+                                <option value="Hair Treatment">Hair Treatment</option>
+                                <option value="Blood Treatment">Blood Treatment</option>
+                                <option value="Skin Color">Skin Color</option>
+                                <option value="Height">Height Treatment</option>
+                                <option value="Hirsutism">Hirsutism</option>
+                                <option value="Nutritional Rehab">Nutritional Rehab</option>
+                                <option value="Reproductive Health">Reproductive Health</option>
+                                <option value="Anemia">Anemia Treatment</option>
+                                <option value="Fatigue">Fatigue & Debility</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group full-width">
+                        <label>Description of Health Issue</label>
+                        <textarea id="description" placeholder="Please describe your health concerns in detail..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary shimmer">Submit to Medical Desk</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo">EKSEERAT</div>
+            <p>&copy; 2024 Ekseerat Herbal Clinic. All Rights Reserved.</p>
+            <div class="socials">
+                <a href="#">Instagram</a>
+                <a href="#">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Button -->
+    <a href="https://wa.me/923102824190?text=I%20want%20to%20book%20a%20consultation." class="fab-consult shimmer">
+        <span>💬</span> Book Consultation
+    </a>
+
+    <script src="main.js"></script>
+</body>
+</html>

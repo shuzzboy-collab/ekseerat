@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Ajmal's Specialized Courses | Ekseerat Herbal Clinic</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body class="secondary-page">
+    <div class="custom-cursor"></div>
+    <div class="noise"></div>
+    <div class="particles-container"></div>
+    <div class="cinematic-overlay"></div>
+    
+    <nav class="nav scrolled">
+        <div class="nav-container">
+            <a href="index.html" class="logo" onclick="window.location.reload();">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 100 100" class="main-icon">
+                        <path d="M50 20 C20 20 10 50 10 80 C10 80 40 90 50 70 C60 90 90 80 90 80 C90 50 80 20 50 20 Z" fill="var(--primary)"/>
+                        <circle cx="50" cy="55" r="12" fill="var(--gold)"/>
+                    </svg>
+                </div>
+                <div class="logo-text-wrapper">
+                    <span class="logo-text">EKSEERAT</span>
+                    <span class="logo-subtext">HERBAL CLINIC</span>
+                </div>
+            </a>
+            <div class="nav-links">
+                <a href="index.html" class="nav-item">Home</a>
+                <a href="index.html#treatments" class="nav-item">Clinical Courses</a>
+                <a href="index.html#forum" class="nav-item">Forum</a>
+            </div>
+            <div class="nav-actions">
+                <a href="https://wa.me/923102824190?text=I%20would%20like%20to%20book%20an%20appointment." class="btn btn-primary shimmer">Book Appointment</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="treatment-detail">
+        <header class="detail-header">
+            <div class="container">
+                <h3 class="pre-title">Clinical Expertise</h3>
+                <h1 class="reveal-text">Dr. Ajmal's <span class="italic">Clinical Courses</span></h1>
+                <p class="reveal-subtext">Proprietary herbal protocols developed through decades of clinical practice to target specific health challenges.</p>
+            </div>
+        </header>
+
+        <section class="treatment-list">
+            <div class="container">
+                <!-- 1. Fat Loss -->
+                <div class="detail-item" id="fat-loss">
+                    <div class="detail-info">
+                        <div class="item-num">01</div>
+                        <h2>Fat Loss Course</h2>
+                        <p class="description">A high-performance metabolic reset that targets visceral fat and regulates lipid levels through alchemical herbal extraction.</p>
+                        <div class="process">
+                            <h3>Focus Areas:</h3>
+                            <ul>
+                                <li>Metabolic Optimization & Thermogenesis</li>
+                                <li>Natural Appetite Suppression</li>
+                                <li>Lipid Profile Balancing</li>
+                            </ul>
+                        </div>
+                        <a href="https://wa.me/923102824190?text=I%20am%20interested%20in%20the%20Fat%20Loss%20Course." class="btn-wa">Consult with Dr. Ajmal</a>
+                    </div>
+                    <div class="detail-visual">
+                        <div class="visual-placeholder green-glow">
+                            <div class="floating-icon">🏃‍♂️</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2. Fertility -->
+                <div class="detail-item reverse" id="fertility">
+                    <div class="detail-info">
+                        <div class="item-num">02</div>
+                        <h2>Fertility Course</h2>
+                        <p class="description">Advanced reproductive support designed to enhance fertility markers and balance the hormonal ecosystem naturally.</p>
+                        <div class="process">
+                            <h3>Focus Areas:</h3>
+                            <ul>
+                                <li>Follicular Health & Vitality</li>
+                                <li>Hormonal Rhythm Regulation</li>
+                                <li>Stress-Induced Infertility Management</li>
+                            </ul>
+                        </div>
+                        <a href="https://wa.me/923102824190?text=I%20am%20interested%20in%20the%20Fertility%20Course." class="btn-wa">Consult with Dr. Ajmal</a>
+                    </div>
+                    <div class="detail-visual">
+                        <div class="visual-placeholder gold-glow">
+                            <div class="floating-icon">👶</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3. Pain -->
+                <div class="detail-item" id="pain">
+                    <div class="detail-info">
+                        <div class="item-num">03</div>
+                        <h2>Pain Course</h2>
+                        <p class="description">Targeted herbal analgesics for chronic neurological and musculoskeletal pain without synthetic side effects.</p>
+                        <div class="process">
+                            <h3>Focus Areas:</h3>
+                            <ul>
+                                <li>Chronic Inflammation Reduction</li>
+                                <li>Neural Pathways Calming</li>
+                                <li>Joint & Bone Mineralization</li>
+                            </ul>
+                        </div>
+                        <a href="https://wa.me/923102824190?text=I%20am%20interested%20in%20the%20Pain%20Course." class="btn-wa">Consult with Dr. Ajmal</a>
+                    </div>
+                    <div class="detail-visual">
+                        <div class="visual-placeholder pearl-glow">
+                            <div class="floating-icon">🩹</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4. Gender Selection -->
+                <div class="detail-item reverse" id="gender">
+                    <div class="detail-info">
+                        <div class="item-num">04</div>
+                        <h2>Gender Selection</h2>
+                        <p class="description">Implementing dietary pH balancing and specific herbal elixirs based on traditional and natural planning principles.</p>
+                        <div class="process">
+                            <h3>Focus Areas:</h3>
+                            <ul>
+                                <li>Body pH Environment Modulation</li>
+                                <li>Cycle Timing Optimization</li>
+                                <li>Specific Nutrient Saturation</li>
+                            </ul>
+                        </div>
+                        <a href="https://wa.me/923102824190?text=I%20am%20interested%20in%20Gender%20Selection." class="btn-wa">Consult with Dr. Ajmal</a>
+                    </div>
+                    <div class="detail-visual">
+                        <div class="visual-placeholder green-glow">
+                            <div class="floating-icon">🧬</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 5. Baldness -->
+                <div class="detail-item" id="hair">
+                    <div class="detail-info">
+                        <div class="item-num">05</div>
+                        <h2>Hair Treatment Course</h2>
+                        <p class="description">Revitalizing the scalp ecosystem and dormant follicles through deep herbal nourishment and DHT balance.</p>
+                        <div class="process">
+                            <h3>Focus Areas:</h3>
+                            <ul>
+                                <li>Scalp Micro-circulation Enhancement</li>
+                                <li>Hair Follicle Root Strengthening</li>
+                                <li>Nutritional Scalp Infusion</li>
+                            </ul>
+                        </div>
+                        <a href="https://wa.me/923102824190?text=I%20am%20interested%20in%20the%20Baldness%20Hair%20Treatment." class="btn-wa">Consult with Dr. Ajmal</a>
+                    </div>
+                    <div class="detail-visual">
+                        <div class="visual-placeholder gold-glow">
+                            <div class="floating-icon">💇‍♂️</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 6. Blood Treatment -->
+                <div class="detail-item reverse" id="blood">
+                    <div class="detail-info">
+                        <div class="item-num">06</div>
+                        <h2>Blood Treatment</h2>
+                        <p class="description">Comprehensive blood purification and oxygenation support using concentrated herbal distillates.</p>
+                        <div class="process">
+                            <h3>Focus Areas:</h3>
+                            <ul>
+                                <li>Toxin Neutralization in Bloodstream</li>
+                                <li>Enhanced Red Blood Cell Vitality</li>
+                                <li>Systemic Immunity Boost</li>
+                            </ul>
+                        </div>
+                        <a href="https://wa.me/923102824190?text=I%20am%20interested%20in%20Blood%20Treatment." class="btn-wa">Consult with Dr. Ajmal</a>
+                    </div>
+                    <div class="detail-visual">
+                        <div class="visual-placeholder pearl-glow">
+                            <div class="floating-icon">🩸</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 7. Skin Color -->
+                <div class="detail-item" id="skin">
+                    <div class="detail-info">
+                        <div class="item-num">07</div>
+                        <h2>Skin Color Treatment</h2>
+                        <p class="description">Deep tissue brightening and melanin regulation from the inside out for a radiant, even complexion.</p>
+                        <div class="process">
+                            <h3>Focus Areas:</h3>
+                            <ul>
+                                <li>Internal Detoxification for Glow</li>
+                                <li>Pigmentation Balance Protocols</li>
+                                <li>Dermal Health Mineralization</li>
+                            </ul>
+                        </div>
+                        <a href="https://wa.me/923102824190?text=I%20am%20interested%20in%20Skin%20Color%20treatment." class="btn-wa">Consult with Dr. Ajmal</a>
+                    </div>
+                    <div class="detail-visual">
+                        <div class="visual-placeholder green-glow">
+                            <div class="floating-icon">✨</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 8. Height -->
+                <div class="detail-item reverse" id="height">
+                    <div class="detail-info">
+                        <div class="item-num">08</div>
+                        <h2>Height Treatment</h2>
+                        <p class="description">Supportive nutrition and growth-hormone precursors to optimize height potential during developmental years.</p>
+                        <div class="process">
+                            <h3>Focus Areas:</h3>
+                            <ul>
+                                <li>Bone Growth Mineral density</li>
+                                <li>Pituitary Support Extracts</li>
+                                <li>Structural Alignment Support</li>
+                            </ul>
+                        </div>
+                        <a href="https://wa.me/923102824190?text=I%20am%20interested%20in%20Height%20Treatment." class="btn-wa">Consult with Dr. Ajmal</a>
+                    </div>
+                    <div class="detail-visual">
+                        <div class="visual-placeholder gold-glow">
+                            <div class="floating-icon">📏</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 9. Hirsutism -->
+                <div class="detail-item" id="hirsutism">
+                    <div class="detail-info">
+                        <div class="item-num">09</div>
+                        <h2>Hirsutism Course</h2>
+                        <p class="description">Addressing the root cause of excessive hair growth by regulating androgen levels through herbal hormone balancing.</p>
+                        <div class="process">
+                            <h3>Focus Areas:</h3>
+                            <ul>
+                                <li>Androgen Sensitivity Management</li>
+                                <li>PCOS-Related Symptom Support</li>
+                                <li>Long-term Hormonal Stability</li>
+                            </ul>
+                        </div>
+                        <a href="https://wa.me/923102824190?text=I%20am%20interested%20in%20Hirsutism%20treatment." class="btn-wa">Consult with Dr. Ajmal</a>
+                    </div>
+                    <div class="detail-visual">
+                        <div class="visual-placeholder pearl-glow">
+                            <div class="floating-icon">🌫️</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 10. Nutritional Rehab -->
+                <div class="detail-item reverse" id="nutritional">
+                    <div class="detail-info">
+                        <div class="item-num">10</div>
+                        <h2>Nutritional Rehabilitation</h2>
+                        <p class="description">Restoring nutrient density and gut absorption efficiency for patients suffering from long-term deficiencies.</p>
+                        <div class="process">
+                            <h3>Focus Areas:</h3>
+                            <ul>
+                                <li>Bio-available Nutrient Saturation</li>
+                                <li>Digestive Enzyme Activation</li>
+                                <li>Cellular Recovery Protocols</li>
+                            </ul>
+                        </div>
+                        <a href="https://wa.me/923102824190?text=I%20am%20interested%20in%20Nutritional%20Rehabilitation." class="btn-wa">Consult with Dr. Ajmal</a>
+                    </div>
+                    <div class="detail-visual">
+                        <div class="visual-placeholder green-glow">
+                            <div class="floating-icon">🍏</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 11. Reproductive Health -->
+                <div class="detail-item" id="reproductive">
+                    <div class="detail-info">
+                        <div class="item-num">11</div>
+                        <h2>Reproductive Health</h2>
+                        <p class="description">Holistic maintenance of the reproductive system to ensure long-term vitality and prevent chronic conditions.</p>
+                        <div class="process">
+                            <h3>Focus Areas:</h3>
+                            <ul>
+                                <li>Systemic Organ Strengthening</li>
+                                <li>Vitality Retention Extracts</li>
+                                <li>Age-Related Support Protocols</li>
+                            </ul>
+                        </div>
+                        <a href="https://wa.me/923102824190?text=I%20am%20interested%20in%20Reproductive%20Health." class="btn-wa">Consult with Dr. Ajmal</a>
+                    </div>
+                    <div class="detail-visual">
+                        <div class="visual-placeholder gold-glow">
+                            <div class="floating-icon">🩺</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 12. Anemia Treatment -->
+                <div class="detail-item reverse" id="anemia">
+                    <div class="detail-info">
+                        <div class="item-num">12</div>
+                        <h2>Anemia Treatment</h2>
+                        <p class="description">Rapid restoration of hemoglobin levels through iron-rich herbal elixirs and bioavailability enhancers.</p>
+                        <div class="process">
+                            <h3>Focus Areas:</h3>
+                            <ul>
+                                <li>Iron-Rich Plant Concentrations</li>
+                                <li>Blood Volume Enhancement</li>
+                                <li>Fatigue Reduction Extracts</li>
+                            </ul>
+                        </div>
+                        <a href="https://wa.me/923102824190?text=I%20am%20interested%20in%20Anemia%20Treatment." class="btn-wa">Consult with Dr. Ajmal</a>
+                    </div>
+                    <div class="detail-visual">
+                        <div class="visual-placeholder pearl-glow">
+                            <div class="floating-icon">💉</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 13. General Debility -->
+                <div class="detail-item" id="fatigue">
+                    <div class="detail-info">
+                        <div class="item-num">13</div>
+                        <h2>General Debility & Fatigue</h2>
+                        <p class="description">A total system recharge for those suffering from burnout, chronic weakness, or post-illness recovery.</p>
+                        <div class="process">
+                            <h3>Focus Areas:</h3>
+                            <ul>
+                                <li>Adrenal Recovery & Adaptogens</li>
+                                <li>Nervous System Stabilization</li>
+                                <li>Deep Energy Reservoir Restoration</li>
+                            </ul>
+                        </div>
+                        <a href="https://wa.me/923102824190?text=I%20am%20interested%20in%20General%20Debility%20and%20Fatigue%20treatment." class="btn-wa">Consult with Dr. Ajmal</a>
+                    </div>
+                    <div class="detail-visual">
+                        <div class="visual-placeholder green-glow">
+                            <div class="floating-icon">⚡</div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="booking-cta">
+            <div class="container">
+                <div class="cta-box">
+                    <h2>Private Consultation</h2>
+                    <p>Direct communication with Dr. Ajmal for personalized treatment mapping.</p>
+                    <a href="https://wa.me/923102824190" class="btn btn-primary">Message via WhatsApp</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo">EKSEERAT</div>
+            <p>&copy; 2024 Ekseerat Herbal Clinic. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
